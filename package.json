@@ -1,0 +1,81 @@
+{
+  "name": "supabase-remove-background",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Remove image backgrounds for free, in the browser: no API key, no sign-up, no server. Transparent cutouts, ID photos and product shots, saved as small WebP and uploaded to Supabase Storage.",
+  "author": {
+    "name": "John Astley Acer",
+    "url": "https://github.com/LynxxAsli"
+  },
+  "license": "MIT",
+  "homepage": "https://supabase-remove-background.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LynxxAsli/Supabase-Remove-Background.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LynxxAsli/Supabase-Remove-Background/issues"
+  },
+  "keywords": [
+    "background-removal",
+    "remove-background",
+    "remove-bg",
+    "transparent-background",
+    "image-segmentation",
+    "id-photo",
+    "passport-photo",
+    "product-photo",
+    "onnxruntime-web",
+    "u2net",
+    "modnet",
+    "supabase",
+    "supabase-storage",
+    "webp",
+    "free-tier",
+    "browser",
+    "react",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "cutout": "node scripts/cutout.mjs"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/sora": "^5.3.0",
+    "@radix-ui/react-label": "^2.1.17",
+    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-tabs": "^1.2.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.86.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "optionalDependencies": {
+    "onnxruntime-node": "^1.31.1",
+    "sharp": "^0.35.6"
+  }
+}

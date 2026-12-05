@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Docs and troubleshooting
+    url: https://supabase-remove-background.vercel.app/docs
+    about: Which model to use, getting a clean cutout, ID photos, upload errors. Most questions are answered here.
+  - name: 🔒 Report a security problem
+    url: https://github.com/LynxxAsli/Supabase-Remove-Background/security/advisories/new
+    about: Please report vulnerabilities privately, not as a public issue.

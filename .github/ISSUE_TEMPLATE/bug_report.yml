@@ -1,0 +1,50 @@
+name: Bug report
+description: Something doesn't work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Never paste a secret key, password or access token here**, and **don't attach photos of other people or anyone's ID photo**. If a specific photo cuts out badly, describe it (what's in it, the background, the size) or share a free stock photo that shows the same problem.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part were you using?
+      options:
+        - Website (Cut out page)
+        - Website (Set up / bucket SQL)
+        - Library in my app (cutout.js)
+        - CLI (scripts/cutout.mjs)
+        - AI prompt
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Which model?
+      options:
+        - Fast
+        - Quality
+        - Portrait
+        - My own / not sure
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what you saw instead. Include the exact error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "e.g. Chrome 131 on Windows 11, Safari on iPhone 13, Node 22"

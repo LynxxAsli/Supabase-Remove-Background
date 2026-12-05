@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Type-check and build the website
+        run: npm run build
+      - name: Tests (library, SQL and CLI)
+        run: npm test
+      - name: Generated SQL is up to date
+        run: |
+          node scripts/cutout.mjs --sql > /tmp/storage-setup.sql
+          diff -u supabase/storage-setup.sql /tmp/storage-setup.sql || (echo "::error::Run: node scripts/cutout.mjs --sql > supabase/storage-setup.sql" && exit 1)
